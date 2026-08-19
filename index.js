@@ -13,3 +13,7 @@ app.listen(PORT, () => {
 app.get("/tentang", (req, res) =>{
     res.send("INi project latihan Git dengan Express.");
 });
+
+app.get("/api/status", (req, res) => {
+    res.json({ status: "ok", kota: "Palembang"});
+});
