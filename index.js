@@ -17,3 +17,8 @@ app.get("/tentang", (req, res) =>{
 app.get("/api/status", (req, res) => {
     res.json({ status: "ok", kota: "Palembang"});
 });
+
+app.use((req, res, next) => {
+    console.log(`${req.method} ${req.url}`);
+    next();
+});
